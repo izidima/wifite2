@@ -223,8 +223,8 @@ class Wifite(object):
 {G}  .     {GR}{D}     {W}{G}     .    {W}
 {G}.´  ·  .{GR}{D}     {W}{G}.  ·  `.  {G}wifite {D}%s{W}
 {G}:  :  : {GR}{D} (¯) {W}{G} :  :  :  {W}{D}automated wireless auditor
-{G}`.  ·  `{GR}{D} /¯\ {W}{G}´  ·  .´  {C}{D}https://github.com/derv82/wifite2
-{G}  `     {GR}{D}/¯¯¯\{W}{G}     ´    {W}
+{G}`.  ·  `{GR}{D} /¯\\ {W}{G}´  ·  .´  {C}{D}https://github.com/derv82/wifite2
+{G}  `     {GR}{D}/¯¯¯\\{W}{G}     ´    {W}
 ''' % Configuration.version)
 
     def user_wants_to_continue(self, targets_remaining, attacks_remaining=0):
